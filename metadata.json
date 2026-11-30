@@ -1,0 +1,6 @@
+{
+  "name": "Kuis Humas & Komunikasi Digital",
+  "description": "Kuis trivia interaktif 10 soal untuk menguji pemahaman seputar Public Relations, komunikasi massa, manajemen krisis, media sosial, dan komunikasi digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
